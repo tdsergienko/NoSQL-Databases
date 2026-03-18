@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "C1",
+    "title": "Linear Algebra",
+    "description": "Vectors and matrices",
+    "year": 2025,
+    "semester": 1,
+    "teacherId": "T1",
+    "format": "offline",
+    "extra": { "room": "B-205" }
+  },
+  {
+    "_id": "C2",
+    "title": "Algorithms",
+    "description": "Sorting, graphs, data structures",
+    "year": 2025,
+    "semester": 1,
+    "teacherId": "T2",
+    "format": "online",
+    "extra": { "onlineLink": "https://class.algorithms.edu" }
+  },
+  {
+    "_id": "C3",
+    "title": "Databases",
+    "description": "SQL and NoSQL fundamentals",
+    "year": 2025,
+    "semester": 2,
+    "teacherId": "T3",
+    "format": "offline",
+    "extra": { "room": "C-110" }
+  },
+  {
+    "_id": "C4",
+    "title": "Computer Networks",
+    "description": "OSI model, TCP/IP, routing",
+    "year": 2025,
+    "semester": 2,
+    "teacherId": "T4",
+    "format": "online",
+    "extra": { "onlineLink": "https://networks.learn.edu" }
+  }
+]

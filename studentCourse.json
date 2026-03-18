@@ -1,0 +1,16 @@
+[
+  { "_id": "SC1", "studentId": "S1", "courseId": "C1" },
+  { "_id": "SC2", "studentId": "S1", "courseId": "C2" },
+
+  { "_id": "SC3", "studentId": "S2", "courseId": "C1" },
+  { "_id": "SC4", "studentId": "S2", "courseId": "C3" },
+
+  { "_id": "SC5", "studentId": "S3", "courseId": "C2" },
+  { "_id": "SC6", "studentId": "S3", "courseId": "C4" },
+
+  { "_id": "SC7", "studentId": "S4", "courseId": "C1" },
+  { "_id": "SC8", "studentId": "S4", "courseId": "C4" },
+
+  { "_id": "SC9", "studentId": "S5", "courseId": "C2" },
+  { "_id": "SC10","studentId": "S5", "courseId": "C3" }
+]

@@ -1,0 +1,6 @@
+[
+  { "_id": "TC1", "teacherId": "T1", "courseId": "C1" },
+  { "_id": "TC2", "teacherId": "T2", "courseId": "C2" },
+  { "_id": "TC3", "teacherId": "T3", "courseId": "C3" },
+  { "_id": "TC4", "teacherId": "T4", "courseId": "C4" }
+]

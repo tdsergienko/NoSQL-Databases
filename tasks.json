@@ -1,0 +1,17 @@
+[
+  { "_id": "T1",  "courseId": "C1", "weight": 0.2, "type": "homework", "deadline": { "$date": "2025-02-10T23:59:00Z" } },
+  { "_id": "T2",  "courseId": "C1", "weight": 0.3, "type": "test",     "deadline": { "$date": "2025-02-20T23:59:00Z" } },
+  { "_id": "T3",  "courseId": "C1", "weight": 0.5, "type": "exam",     "deadline": { "$date": "2025-03-10T23:59:00Z" } },
+
+  { "_id": "T4",  "courseId": "C2", "weight": 0.2, "type": "homework", "deadline": { "$date": "2025-02-05T23:59:00Z" } },
+  { "_id": "T5",  "courseId": "C2", "weight": 0.3, "type": "test",     "deadline": { "$date": "2025-02-18T23:59:00Z" } },
+  { "_id": "T6",  "courseId": "C2", "weight": 0.5, "type": "exam",     "deadline": { "$date": "2025-03-15T23:59:00Z" } },
+
+  { "_id": "T7",  "courseId": "C3", "weight": 0.25, "type": "homework", "deadline": { "$date": "2025-04-05T23:59:00Z" } },
+  { "_id": "T8",  "courseId": "C3", "weight": 0.25, "type": "test",     "deadline": { "$date": "2025-04-20T23:59:00Z" } },
+  { "_id": "T9",  "courseId": "C3", "weight": 0.5,  "type": "exam",     "deadline": { "$date": "2025-05-15T23:59:00Z" } },
+
+  { "_id": "T10", "courseId": "C4", "weight": 0.25, "type": "homework", "deadline": { "$date": "2025-04-10T23:59:00Z" } },
+  { "_id": "T11", "courseId": "C4", "weight": 0.25, "type": "test",     "deadline": { "$date": "2025-04-25T23:59:00Z" } },
+  { "_id": "T12", "courseId": "C4", "weight": 0.5,  "type": "exam",     "deadline": { "$date": "2025-05-20T23:59:00Z" } }
+]

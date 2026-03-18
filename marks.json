@@ -1,0 +1,41 @@
+[
+  { "mark": 5, "courseId": "C1", "studentId": "S1", "teacherId": "T1", "taskId": "T1" },
+  { "mark": 4, "courseId": "C1", "studentId": "S1", "teacherId": "T1", "taskId": "T2" },
+  { "mark": 3, "courseId": "C1", "studentId": "S1", "teacherId": "T1", "taskId": "T3" },
+
+  { "mark": 4, "courseId": "C1", "studentId": "S2", "teacherId": "T1", "taskId": "T1" },
+  { "mark": 3, "courseId": "C1", "studentId": "S2", "teacherId": "T1", "taskId": "T2" },
+  { "mark": 5, "courseId": "C1", "studentId": "S2", "teacherId": "T1", "taskId": "T3" },
+
+  { "mark": 2, "courseId": "C1", "studentId": "S4", "teacherId": "T1", "taskId": "T1" },
+  { "mark": 3, "courseId": "C1", "studentId": "S4", "teacherId": "T1", "taskId": "T2" },
+  { "mark": 4, "courseId": "C1", "studentId": "S4", "teacherId": "T1", "taskId": "T3" },
+
+  { "mark": 5, "courseId": "C2", "studentId": "S1", "teacherId": "T2", "taskId": "T4" },
+  { "mark": 4, "courseId": "C2", "studentId": "S1", "teacherId": "T2", "taskId": "T5" },
+  { "mark": 5, "courseId": "C2", "studentId": "S1", "teacherId": "T2", "taskId": "T6" },
+
+  { "mark": 3, "courseId": "C2", "studentId": "S3", "teacherId": "T2", "taskId": "T4" },
+  { "mark": 4, "courseId": "C2", "studentId": "S3", "teacherId": "T2", "taskId": "T5" },
+  { "mark": 3, "courseId": "C2", "studentId": "S3", "teacherId": "T2", "taskId": "T6" },
+
+  { "mark": 4, "courseId": "C2", "studentId": "S5", "teacherId": "T2", "taskId": "T4" },
+  { "mark": 5, "courseId": "C2", "studentId": "S5", "teacherId": "T2", "taskId": "T5" },
+  { "mark": 4, "courseId": "C2", "studentId": "S5", "teacherId": "T2", "taskId": "T6" },
+
+  { "mark": 5, "courseId": "C3", "studentId": "S2", "teacherId": "T3", "taskId": "T7" },
+  { "mark": 4, "courseId": "C3", "studentId": "S2", "teacherId": "T3", "taskId": "T8" },
+  { "mark": 5, "courseId": "C3", "studentId": "S2", "teacherId": "T3", "taskId": "T9" },
+
+  { "mark": 2, "courseId": "C3", "studentId": "S5", "teacherId": "T3", "taskId": "T7" },
+  { "mark": 3, "courseId": "C3", "studentId": "S5", "teacherId": "T3", "taskId": "T8" },
+  { "mark": 2, "courseId": "C3", "studentId": "S5", "teacherId": "T3", "taskId": "T9" },
+
+  { "mark": 4, "courseId": "C4", "studentId": "S3", "teacherId": "T4", "taskId": "T10" },
+  { "mark": 5, "courseId": "C4", "studentId": "S3", "teacherId": "T4", "taskId": "T11" },
+  { "mark": 3, "courseId": "C4", "studentId": "S3", "teacherId": "T4", "taskId": "T12" },
+
+  { "mark": 3, "courseId": "C4", "studentId": "S4", "teacherId": "T4", "taskId": "T10" },
+  { "mark": 2, "courseId": "C4", "studentId": "S4", "teacherId": "T4", "taskId": "T11" },
+  { "mark": 4, "courseId": "C4", "studentId": "S4", "teacherId": "T4", "taskId": "T12" }
+]
