@@ -1,8 +1,16 @@
 # Итоговое задание по модулю 3 - MongoDB Sharding
 
-## Запуск проекта
+## Генерация данных для таблиц
 
-Полный запуск (рекомендуется):
+Перед запуском проекта необходимо сгенерировать данные
+
+```bash
+make generate
+```
+
+---
+
+## Запуск проекта
 
 ```bash
 make restart
@@ -11,7 +19,7 @@ make restart
 Что делает:
 - поднимает MongoDB кластер
 - инициализирует шардинг
-- загружает данные
+- загружает сгенерированные данные
 
 ---
 
@@ -28,3 +36,7 @@ make cli
 ```bash
 make benchmark
 ```
+
+## Отчет
+
+https://docs.google.com/document/d/1Lfc3EbW2oXeqivP-J-M4L9wgTHsiL2lsQofUIDoqguA/edit?usp=sharing
